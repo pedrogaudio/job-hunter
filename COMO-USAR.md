@@ -10,7 +10,7 @@ O job-hunter funciona em dois produtos da Anthropic. Escolha o que você usa:
 | Busca diária automática | Sim (tarefa agendada) | Não nativo; só com cron |
 | Plano | Pago (Pro, Max, Team, Enterprise) para plugins | Conta com acesso ao Claude Code |
 
-Nos comandos abaixo, troque `SEU-USUARIO` pelo dono do repositório no GitHub.
+Nos comandos abaixo, troque `pedrogaudio` pelo dono do repositório no GitHub.
 
 ---
 
@@ -20,7 +20,7 @@ Nos comandos abaixo, troque `SEU-USUARIO` pelo dono do repositório no GitHub.
 
 1. Abra o app e vá em **Customize** (barra lateral) → aba **Plugins**.
 2. Clique em **Add marketplace** (em algumas versões: **Add** → **Add marketplace** → **Add from a repository**).
-3. Digite `SEU-USUARIO/job-hunter` e confirme.
+3. Digite `pedrogaudio/job-hunter` e confirme.
 4. Na lista de plugins, abra **job-hunter** e clique em **Install** (ou **Add**).
 
 Os nomes dos botões mudam um pouco entre versões do app; procure pelos equivalentes.
@@ -56,14 +56,14 @@ Instale o Claude Code seguindo a página oficial: https://code.claude.com/docs
 Dentro do Claude Code:
 
 ```
-/plugin marketplace add SEU-USUARIO/job-hunter
+/plugin marketplace add pedrogaudio/job-hunter
 /plugin install job-hunter@job-hunter
 ```
 
 Ou pelo terminal, fora de uma sessão:
 
 ```bash
-claude plugin marketplace add SEU-USUARIO/job-hunter
+claude plugin marketplace add pedrogaudio/job-hunter
 claude plugin install job-hunter@job-hunter
 ```
 

@@ -8,12 +8,12 @@ Nasceu de uma rotina diária real de busca de vagas .NET remotas, testada em nov
 
 ## Instalação rápida
 
-**App do Claude (desktop):** Customize → Plugins → Add marketplace → `SEU-USUARIO/job-hunter` → instale **job-hunter**.
+**App do Claude (desktop):** Customize → Plugins → Add marketplace → `pedrogaudio/job-hunter` → instale **job-hunter**.
 
 **Claude Code:**
 
 ```
-/plugin marketplace add SEU-USUARIO/job-hunter
+/plugin marketplace add pedrogaudio/job-hunter
 /plugin install job-hunter@job-hunter
 ```
 
