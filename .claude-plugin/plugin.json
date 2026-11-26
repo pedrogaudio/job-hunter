@@ -1,6 +1,6 @@
 {
   "name": "job-hunter",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Busca de vagas guiada pelo CV: entrevista de perfil, revisão de currículo e varredura de sites de vagas e consultorias, com classificação e textos de candidatura.",
   "author": { "name": "Pedro Gaudio" },
   "license": "MIT",

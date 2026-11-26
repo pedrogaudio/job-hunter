@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões seguem [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.2.1] - 2026-11-26
+
+### Alterado
+- Regra principal nas três skills: não inventar nada; qualquer dúvida vira pergunta.
+- Nova classificação "A confirmar" para buscas agendadas sem ninguém para responder, com a dúvida escrita e listada no resumo.
+
 ## [0.2.0] - 2026-11-26
 
 ### Adicionado

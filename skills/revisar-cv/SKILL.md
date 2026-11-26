@@ -9,6 +9,15 @@ Regra de ouro: **só fatos que a pessoa confirmou**. Você pode reescrever, cort
 
 Se existir `perfil.yaml` (skill `perfil`), leia antes: os cargos-alvo e o nível dizem para que vagas o CV precisa funcionar, e `idiomas` diz se é preciso uma versão em outro idioma.
 
+## Regra principal: na dúvida, pergunte
+
+Não invente nada. Qualquer informação que não esteja escrita no CV, no `perfil.yaml` ou dita pela pessoa nesta conversa é dúvida, e dúvida vira pergunta:
+
+- Não deduza, não complete lacunas com o "mais provável" e não use exemplos deste arquivo como se fossem dados da pessoa.
+- Se o CV for ambíguo (data, cargo, tecnologia, nível, idioma), pergunte antes de gravar ou de usar.
+- Se uma resposta da pessoa deixar margem para duas leituras, confirme qual é.
+- Prefira uma pergunta a mais do que um dado errado. Agrupe as dúvidas (até 4 por vez, múltipla escolha quando houver a ferramenta) para não cansar a pessoa.
+
 ## Passo 1: ler e diagnosticar
 
 Leia o CV inteiro. Se vierem duas versões (ex.: português e inglês), compare as duas.

@@ -9,6 +9,15 @@ Objetivo: sair desta conversa com um `perfil.yaml` em que **tudo foi confirmado 
 
 O formato completo está em `perfil.exemplo.yaml` (nesta pasta). Siga os mesmos campos.
 
+## Regra principal: na dúvida, pergunte
+
+Não invente nada. Qualquer informação que não esteja escrita no CV, no `perfil.yaml` ou dita pela pessoa nesta conversa é dúvida, e dúvida vira pergunta:
+
+- Não deduza, não complete lacunas com o "mais provável" e não use exemplos deste arquivo como se fossem dados da pessoa.
+- Se o CV for ambíguo (data, cargo, tecnologia, nível, idioma), pergunte antes de gravar ou de usar.
+- Se uma resposta da pessoa deixar margem para duas leituras, confirme qual é.
+- Prefira uma pergunta a mais do que um dado errado. Agrupe as dúvidas (até 4 por vez, múltipla escolha quando houver a ferramenta) para não cansar a pessoa.
+
 ## Antes de começar
 
 1. Procure um `perfil.yaml` existente na pasta de trabalho da pessoa. Se existir, pergunte se ela quer **atualizar** (repassa só os blocos que mudaram) ou **refazer**.

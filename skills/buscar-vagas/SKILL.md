@@ -15,6 +15,15 @@ Arquivos da pessoa:
 - `perfil.yaml`: na raiz da pasta de busca da pessoa (pasta conectada ou arquivo anexado). Sem ele, rode antes a skill `perfil`.
 - Na subpasta `busca.onde_salvar` (relativa à pasta do `perfil.yaml`): `vistas.json` (vagas já avaliadas) e `vagas.md` (o relatório).
 
+## Regra principal: na dúvida, pergunte
+
+Não invente nada: nem dado da pessoa, nem dado da vaga.
+
+- Use só o que está no `perfil.yaml`, no CV e na descrição da vaga. O que a vaga não diz (salário, regime, se aceita o país da pessoa, nível) fica "não informado", nunca suposto.
+- **Com a pessoa presente:** se um campo do perfil necessário para decidir estiver vazio ou ambíguo, ou se a vaga for ambígua num ponto que muda a classificação, pergunte antes de classificar (agrupe até 4 dúvidas por vez).
+- **Em busca agendada, sem ninguém para responder:** não chute. Classifique a vaga como **"A confirmar"**, escreva exatamente qual é a dúvida, e liste essas dúvidas no resumo para a pessoa responder depois. Uma resposta que valha para as próximas buscas deve ir para o `perfil.yaml` (com a confirmação dela).
+- Nos textos de candidatura, cada fato precisa estar no perfil ou no CV. Se faltar um dado para o texto ficar bom (um número, o tamanho de um time), deixe o texto sem ele e pergunte, em vez de completar.
+
 ## Passo 1: preparar
 
 1. Leia `perfil.yaml` inteiro e `vistas.json` (se não existir, comece com lista vazia).
@@ -67,7 +76,8 @@ Para cada vaga nova, aplique nesta ordem:
 2. **Salário**, quando a vaga informar: converta para mensal na `remuneracao.moeda_referencia` (anual ÷ `pagamentos_ano`, ou ÷ 12 se não houver; por hora × 168; câmbio do dia, aproximado, buscado na web) e escreva o valor convertido. Abaixo de `minimo_mensal` → no máximo **Menor**, dizendo que está abaixo do mínimo.
 3. **Renda extra**: trabalho part-time, por hora ou freela que aceita onde a pessoa mora, se `trabalho.aceita_renda_extra` for `true`. Avalie pelo valor por hora contra `renda_extra_minimo_hora`.
 4. **Alta**: passou no item 1, nível aceito, competências principais batem, não falta requisito obrigatório importante e, se houver salário, ele atinge `meta_mensal`. Vaga com nível abaixo de `objetivo.nivel_atual` só é Alta se o salário informado atingir a meta.
-5. **Menor**: o resto que passou pelo item 1 (falta um requisito obrigatório, banco de talentos sem vaga real, nível abaixo do atual sem salário informado ou abaixo da meta, informação insuficiente).
+5. **A confirmar**: a decisão depende de algo que nem a vaga nem o perfil dizem (ex.: não diz se aceita quem mora fora, perfil sem salário mínimo). Escreva a dúvida exata. Se a pessoa estiver presente, pergunte em vez de usar esta categoria.
+6. **Menor**: o resto que passou pelo item 1 (falta um requisito obrigatório, banco de talentos sem vaga real, nível abaixo do atual sem salário informado ou abaixo da meta, informação insuficiente).
 
 Para cada uma, escreva o **porquê** em uma linha: o que bate, o que falta, valor convertido, nível.
 
@@ -80,7 +90,7 @@ Escreva no lugar que a pessoa usa:
 
 Formato:
 
-1. Uma tabela de controle com as colunas **Encontrada | Vaga (link) | Empresa | Fonte | Aderência | Por quê | Status**. Status começa como "Pendente" (outros: Enviado, Entrevista agendada, Entrevista feita, Recusado, Descartado). Linhas novas no topo; ordem: Pendente, Entrevista agendada, Entrevista feita, Enviado, Recusado; dentro de cada status, mais recente primeiro. Nunca altere linhas antigas, só mova linhas inteiras para reordenar; linhas que a pessoa marcou como Descartado vão para uma tabela "Descartadas" no fim.
+1. Uma tabela de controle com as colunas **Encontrada | Vaga (link) | Empresa | Fonte | Aderência | Por quê | Status**. Aderência é Alta, Menor, Renda extra ou A confirmar. Status começa como "Pendente" (outros: Enviado, Entrevista agendada, Entrevista feita, Recusado, Descartado). Linhas novas no topo; ordem: Pendente, Entrevista agendada, Entrevista feita, Enviado, Recusado; dentro de cada status, mais recente primeiro. Nunca altere linhas antigas, só mova linhas inteiras para reordenar; linhas que a pessoa marcou como Descartado vão para uma tabela "Descartadas" no fim.
 2. Uma seção **"Vagas de <dd/mm>"** com, para cada Alta e Renda extra: Stack, Condições (com valor convertido), Pontos fracos, Como enviar e um **texto pronto** (e-mail com assunto, mensagem direta ou nota de candidatura). Depois, uma lista "Match menor" (uma linha por vaga) e "Ficaram de fora" (motivos curtos), e uma linha com as fontes que falharam.
 3. Acrescente a `vistas.json` **todas** as vagas avaliadas, inclusive as descartadas, para não reavaliá-las amanhã: `[{"link":..., "empresa":..., "titulo":..., "data":..., "classificacao": "alta|menor|renda-extra|descartada"}]`.
 4. Se alguma fonte exigir atribuição nos `termos` (ex.: Himalayas, We Work Remotely), inclua no fim da seção do dia uma linha "Fontes:" com o nome e o link de cada uma, e use nas vagas o link de candidatura que a fonte indica.
@@ -98,7 +108,7 @@ Sem nenhuma vaga nova: registre só "Vagas de <dd/mm>: nenhuma vaga nova hoje."
 
 ## Passo 6: resumo para a pessoa
 
-Mensagem curta: quantas vagas novas por fonte, quantas Alta, a melhor delas em uma linha, fontes que falharam e o link ou caminho do relatório. **Nunca envie candidaturas, e-mails ou mensagens em nome da pessoa**: só prepare os textos.
+Mensagem curta: quantas vagas novas por fonte, quantas Alta, as dúvidas pendentes (vagas "A confirmar" e campos do perfil que faltaram), a melhor delas em uma linha, fontes que falharam e o link ou caminho do relatório. **Nunca envie candidaturas, e-mails ou mensagens em nome da pessoa**: só prepare os textos.
 
 ## Agendar
 
