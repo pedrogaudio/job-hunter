@@ -1,0 +1,88 @@
+# Perfil de busca de vagas. Gerado pela skill "perfil" a partir do CV e de uma entrevista.
+# Pessoa fictícia, só para mostrar o formato.
+# Tudo aqui foi confirmado pela pessoa. Campos que ela não quis responder ficam null.
+
+versao_perfil: 1
+atualizado_em: 2026-11-26
+
+# perfil.yaml fica sempre na raiz da pasta de busca da pessoa.
+
+pessoa:
+  nome: Ana Souza
+  assinatura: Ana Souza          # como assinar os textos de candidatura
+  email: null                    # opcional; só se ela quiser nos textos
+  linkedin: null
+
+objetivo:
+  cargos_alvo: [Desenvolvedora Back-end Java, Engenheira de Software]
+  area: tecnologia                 # tecnologia | dados | produto | design | vendas | financeiro | operacional | saude | outra (texto livre)
+  nivel_atual: pleno               # estagio | junior | pleno | senior | especialista | lideranca
+  niveis_aceitos: [pleno, senior]  # mesmos valores; pode incluir níveis abaixo do atual
+  quer_lideranca: as-vezes         # sim | nao | as-vezes
+  observacao: Quer sair de consultoria e ir para produto.
+
+competencias:
+  principais: [Java 17, Spring Boot, PostgreSQL, Kafka]
+  secundarias: [Docker, AWS (básico), React (básico)]
+  evitar: [PHP]                   # tecnologias que não quer usar
+  anos_experiencia: 6
+  destaques:                      # fatos reais do CV que valem citar nos textos
+    - Migrou um monólito de pagamentos para microsserviços com Kafka.
+    - Mentora de 3 devs júnior desde 2025.
+
+idiomas:
+  - idioma: portugues
+    nivel: nativo
+    usa_no_trabalho: true
+  - idioma: ingles
+    nivel: intermediario          # basico | intermediario | profissional | fluente | nativo
+    usa_no_trabalho: false        # já trabalhou usando no dia a dia?
+    quer_trabalhar_nele: true
+
+formacao:                         # perguntar sempre que estagio estiver em niveis_aceitos
+  curso: Ciência da Computação
+  matriculado: false
+  previsao_conclusao: null        # AAAA-MM
+
+localizacao:
+  mora_em: {cidade: Recife, pais: BR}   # pais em código ISO de 2 letras
+  fuso: America/Recife
+  cidadanias: [BR]                # códigos ISO
+  autorizacao_de_trabalho: [BR]   # países onde pode ser contratada sem visto; use UE para todos os países da União Europeia
+  aceita_mudar: false
+  paises_aceitos_para_mudar: []   # códigos ISO ou UE; só vale se aceita_mudar for true
+  horarios_aceitos: [brasil, eua-leste]  # brasil | eua-leste | eua-oeste | europa-ocidental | europa-central | qualquer
+
+trabalho:
+  modalidades: [remoto]           # remoto | hibrido | presencial
+  cidades_hibrido_presencial: []  # onde aceita ir ao escritório
+  regimes: [clt, pj, contractor-usd]  # clt = empregado com carteira/contrato de trabalho em qualquer país; pj = autônomo ou empresa própria (PJ, recibos verdes, freelancer registrado); contractor-usd / contractor-eur = prestador para empresa estrangeira pago nessa moeda; estagio
+  carga: [integral]               # integral | meio-periodo | freela
+  aceita_renda_extra: true        # freelas part-time (ex.: avaliação de código para IA)
+
+remuneracao:
+  moeda_referencia: BRL
+  pagamentos_ano: 13.33           # 12 (padrão), 13.33 (CLT no Brasil, com 13º e férias), 14 (Portugal); usado para converter valores anuais
+  meta_mensal: 14000              # tempo integral, bruto
+  minimo_mensal: 11000            # abaixo disso a vaga é no máximo "Menor"
+  renda_extra_minimo_hora: 150    # na moeda de referência
+  observacao: Em PJ, meta 20% maior.
+
+exclusoes:
+  setores: [apostas]
+  empresas: []
+  outras: [vagas só para residentes dos EUA]
+
+busca:
+  fontes_ligadas: [remotar, weworkremotely, himalayas]   # ids do catálogo de fontes
+  usar_linkedin: false            # a pessoa decide; automação vai contra os termos do LinkedIn
+  termos: ["Java developer", "Spring Boot", "desenvolvedora Java", "backend Java"]
+  frequencia: diaria              # diaria | dias-uteis | semanal | sob-demanda
+  horario: "20:00"                # horário local para a busca agendada
+  onde_salvar: vagas/             # relativo à pasta do perfil.yaml; ali ficam vagas.md e vistas.json
+
+textos:
+  idioma_padrao: o-da-vaga        # o-da-vaga | pt | en | es
+  regras:
+    - Não dizer que já trabalhou em inglês; dizer que tem inglês intermediário e quer trabalhar em inglês.
+    - Citar a mentoria quando a vaga valorizar liderança ou apoio ao time.

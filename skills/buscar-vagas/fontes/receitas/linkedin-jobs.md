@@ -6,7 +6,7 @@ Requer o navegador do app com o LinkedIn já logado. Se aparecer tela de login, 
 
 `https://www.linkedin.com/jobs/search-results/?keywords=<termo>&geoId=<geoId>&f_WT=<modalidade>&f_TPR=r86400`
 
-- `geoId`: país ou região onde a vaga é anunciada. Brasil = `106057199`.
+- `geoId`: país, região ou cidade onde a vaga é anunciada. Brasil = `106057199`. Para outro lugar, digite-o no campo de localização da busca do LinkedIn, escolha a sugestão e copie o `geoId` da URL; grave no perfil para as próximas buscas.
 - `f_WT`: `1` presencial, `2` remoto, `3` híbrido (pode combinar: `2,3`).
 - `f_TPR=r86400`: últimas 24h.
 - Termos: vêm do perfil (cargo + tecnologia principal, em inglês e no idioma local).

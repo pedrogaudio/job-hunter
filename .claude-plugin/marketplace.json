@@ -1,0 +1,11 @@
+{
+  "name": "job-hunter",
+  "owner": { "name": "Pedro Gaudio" },
+  "plugins": [
+    {
+      "name": "job-hunter",
+      "source": "./",
+      "description": "Busca de vagas guiada pelo CV: entrevista de perfil, revisão de currículo e varredura de sites de vagas."
+    }
+  ]
+}

@@ -8,10 +8,10 @@ Cada fonte do `catalogo.yaml` tem os campos abaixo. A skill de busca cruza essas
 | `nome` | texto | Nome do site como as pessoas conhecem. |
 | `url` | texto | Página inicial ou de busca. |
 | `tipo` | `rede-social` \| `consultoria` \| `job-board` \| `agregador` \| `marketplace-freela` | Natureza da fonte. |
-| `regioes` | lista | Onde ficam as vagas ou quem pode se candidatar: `brasil`, `latam`, `mundo`, `europa`, `eua`, `reino-unido`, `canada`. |
-| `aceita_morador_brasil_remoto` | `sim` \| `as-vezes` \| `raro` \| `nao` | Quão comum é achar ali vaga remota que aceite quem mora no Brasil. |
+| `regioes` | lista | Onde ficam as vagas ou quem pode se candidatar: `brasil`, `latam`, `mundo`, `europa`, `eua`, `reino-unido`, `canada`, ou o código ISO de um país (ex.: `PT`) para sites de um só país. |
+| `aceita_morador_brasil_remoto` | `sim` \| `as-vezes` \| `raro` \| `nao` | Quão comum é achar ali vaga remota que aceite quem mora no Brasil. Medido no primeiro perfil testado; para outros países, avalie pelas `regioes`. |
 | `modalidades` | lista | `remoto`, `hibrido`, `presencial`. |
-| `regimes` | lista | `clt`, `pj`, `contractor-usd`, `contractor-eur`, `freela`, `estagio`. |
+| `regimes` | lista | `clt` (empregado com contrato de trabalho, em qualquer país), `pj` (autônomo ou empresa própria: PJ, recibos verdes, freelancer registrado), `contractor-usd` / `contractor-eur` (prestador para empresa estrangeira pago nessa moeda), `freela` (por projeto ou hora), `estagio`. |
 | `areas` | lista | `tecnologia`, `geral`, `startups`, `operacional`, `estagio-trainee`, `executivo`. |
 | `idioma_vagas` | lista | `pt`, `en`, `es`, ... |
 | `acesso.metodo` | `navegador-logado` \| `pagina-publica` \| `api` \| `rss` \| `manual` | Como a busca lê as vagas. `manual` = a skill só sugere o link para a pessoa abrir. |

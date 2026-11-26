@@ -1,6 +1,6 @@
 # Himalayas
 
-A página do site bloqueia acesso automático (verificação anti-robô). Use a API pública oficial. Status: **ainda não testada na prática**.
+A página do site bloqueia acesso automático (verificação anti-robô), mas a API pública oficial não. Use só a API, por requisição direta (fetch/curl), nunca pelo navegador. Status: **ainda não testada na prática**.
 
 ## API
 
@@ -23,5 +23,5 @@ Campos úteis: `title`, `companyName`, `minSalary`, `maxSalary`, `salaryPeriod`,
 - Mostrar crédito visível ao Himalayas com link para himalayas.app.
 - O botão de candidatura deve usar o `applicationLink` da API.
 - Não repassar as vagas para outros agregadores ou job boards.
-- Chamar a API do lado do servidor (MCP), não do navegador.
+- Chamar a API por requisição direta (fetch, curl ou o futuro MCP), não pelo navegador.
 - Termos completos: https://himalayas.app/terms#api (ler antes de publicar).

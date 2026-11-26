@@ -2,6 +2,22 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões seguem [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.2.0] - 2026-11-26
+
+### Adicionado
+- Skill `perfil`: lê o CV (PT ou EN) e confirma o perfil com perguntas de múltipla escolha; gera `perfil.yaml`.
+- Skill `revisar-cv`: diagnóstico em 9 itens, 5 melhorias de maior impacto, versão revisada ou traduzida sem inventar experiência.
+- Skill `buscar-vagas`: escolhe fontes pelo perfil, busca, deduplica com `vistas.json`, classifica (Alta, Menor, Renda extra), registra e prepara textos de candidatura.
+- `perfil.exemplo.yaml` com pessoa fictícia, `marketplace.json` e guia `COMO-USAR.md`.
+
+- Fichas a testar: Gupy, Vagas.com, ITJobs.pt e Landing.jobs (catálogo com 31 fontes).
+
+### Alterado
+- Catálogo de fontes movido para `skills/buscar-vagas/fontes/`.
+- Perfil ganhou nível atual, formação (estágio), pagamentos por ano, horário da busca e valores permitidos de cada campo.
+- Classificação passou a checar regime, carga, idioma exigido, residência e autorização de trabalho separadamente.
+- `vistas.json` guarda também as vagas descartadas.
+
 ## [0.1.0] - 2026-11-26
 
 ### Adicionado

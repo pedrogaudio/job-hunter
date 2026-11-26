@@ -403,8 +403,10 @@ fontes:
       https://himalayas.app/terms#api.
     teste:
       data: 2026-11-26
-      resultado: bloqueado
-      observacao: Página bloqueada por verificação anti-robô. API ainda não testada.
+      resultado: nao-testado
+      observacao: >-
+        A página bloqueia robôs (verificação anti-robô), mas isso não afeta a
+        API. A API ainda não foi testada; usar só por requisição direta.
     receita: fontes/receitas/himalayas.md
     notas: Dados atualizados 1x por dia; não adianta consultar mais que isso.
 
@@ -581,3 +583,73 @@ fontes:
     teste: {data: 2026-11-26, resultado: nao-testado, observacao: Voltado a Europa e Reino Unido.}
     receita: null
     notas: Empresas com flexibilidade auditada.
+
+  # ---------- Fichas a testar (lacunas apontadas na revisão) ----------
+
+  - id: gupy
+    nome: Gupy (portal de vagas)
+    url: https://portal.gupy.io/
+    tipo: job-board
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: sim
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [clt, estagio, pj]
+    areas: [geral, tecnologia, estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 48h
+    termos: null
+    teste: {data: null, resultado: nao-testado, observacao: Maior plataforma de vagas CLT e estágio no Brasil.}
+    receita: null
+    notas: Muitas vagas da Remotar e do LinkedIn vêm daqui; deduplicar por empresa e título.
+
+  - id: vagas-com
+    nome: Vagas.com
+    url: https://www.vagas.com.br/
+    tipo: job-board
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [clt, estagio]
+    areas: [geral, operacional, estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 48h
+    termos: null
+    teste: {data: null, resultado: nao-testado, observacao: null}
+    receita: null
+    notas: null
+
+  - id: itjobs-pt
+    nome: ITJobs.pt
+    url: https://www.itjobs.pt/
+    tipo: job-board
+    regioes: [PT]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [clt, pj]
+    areas: [tecnologia]
+    idioma_vagas: [pt, en]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 48h
+    termos: null
+    teste: {data: null, resultado: nao-testado, observacao: Principal site de vagas de TI em Portugal.}
+    receita: null
+    notas: Para quem mora em Portugal ou tem autorização de trabalho na UE.
+
+  - id: landing-jobs
+    nome: Landing.jobs
+    url: https://landing.jobs/jobs
+    tipo: job-board
+    regioes: [PT, europa]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [clt, contractor-eur]
+    areas: [tecnologia]
+    idioma_vagas: [en, pt]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: null, resultado: nao-testado, observacao: Mostra faixa salarial e aceita relocação em parte das vagas.}
+    receita: null
+    notas: null

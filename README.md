@@ -10,15 +10,17 @@ Nasceu de uma rotina diária real de busca de vagas .NET remotas, testada em nov
 
 | Parte | Situação |
 | --- | --- |
-| Catálogo de fontes (`fontes/`) | **v1 pronto**: 27 sites com ficha e 11 receitas de busca |
-| Skill de entrevista de perfil | a fazer |
-| Skill de revisão de CV | a fazer |
-| Skill de busca e classificação | a fazer (hoje existe como prompt de tarefa agendada) |
-| MCP com as buscas de sites públicos | a fazer |
+| Catálogo de fontes | pronto: 31 sites com ficha e 11 receitas de busca |
+| Skill `perfil` (entrevista a partir do CV) | pronta para teste |
+| Skill `revisar-cv` | pronta para teste |
+| Skill `buscar-vagas` (busca, classificação, textos) | pronta para teste |
+| MCP com as buscas de sites públicos | a fazer (hoje a busca usa o navegador e leitura direta) |
+
+Para instalar e usar, veja [COMO-USAR.md](COMO-USAR.md).
 
 ## Como as fontes são escolhidas
 
-Nenhum site sai do catálogo por não servir para alguém. Cada fonte tem uma ficha (`fontes/catalogo.yaml`, campos em `fontes/SCHEMA.md`) dizendo regiões, modalidades, regimes, áreas e como acessar. A skill de busca cruza essas fichas com o perfil da pessoa:
+Nenhum site sai do catálogo por não servir para alguém. Cada fonte tem uma ficha (`skills/buscar-vagas/fontes/catalogo.yaml`) dizendo regiões, modalidades, regimes, áreas e como acessar. A skill de busca cruza essas fichas com o perfil da pessoa:
 
 - quem mora no Brasil e quer remoto usa, por exemplo, LinkedIn e Remotar;
 - quem tem cidadania europeia e aceita mudar ganha também EuropeRemotely, Otta e Cord;
@@ -30,17 +32,25 @@ Quando um site bloqueia robôs, a ficha registra uma porta alternativa (API ofic
 ## Estrutura
 
 ```
-.claude-plugin/plugin.json   manifesto do plugin
-fontes/
-  catalogo.yaml              ficha de cada site
-  SCHEMA.md                  o que significa cada campo
-  receitas/<id>.md           passo a passo de busca de cada site testado
+.claude-plugin/
+  plugin.json                manifesto do plugin
+  marketplace.json           permite instalar a partir deste repositório
+skills/
+  perfil/                    entrevista a partir do CV -> perfil.yaml
+    SKILL.md
+    perfil.exemplo.yaml      formato do perfil (pessoa fictícia)
+  revisar-cv/SKILL.md        diagnóstico e melhorias do currículo
+  buscar-vagas/              busca, deduplicação, classificação e textos
+    SKILL.md
+    fontes/catalogo.yaml     ficha de cada site
+    fontes/SCHEMA.md         o que significa cada campo
+    fontes/receitas/<id>.md  passo a passo de busca de cada site
 ```
 
 ## Como contribuir com uma fonte
 
-1. Acrescente a ficha em `fontes/catalogo.yaml` seguindo `fontes/SCHEMA.md`.
-2. Se testou a busca, escreva `fontes/receitas/<id>.md` e preencha `teste` com data, resultado e observação.
+1. Acrescente a ficha em `skills/buscar-vagas/fontes/catalogo.yaml` seguindo o `SCHEMA.md` da mesma pasta.
+2. Se testou a busca, escreva `skills/buscar-vagas/fontes/receitas/<id>.md` e preencha `teste` com data, resultado e observação.
 3. Respeite os termos de uso do site e registre-os em `termos`.
 4. Abra um pull request.
 
