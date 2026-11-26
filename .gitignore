@@ -1,0 +1,12 @@
+# Dados pessoais de quem usa o plugin
+perfil.yaml
+perfil.*.yaml
+!perfil.exemplo.yaml
+cv/
+*.pdf
+*.docx
+vistas.json
+.env
+.DS_Store
+node_modules/
+__pycache__/

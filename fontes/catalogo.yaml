@@ -1,0 +1,583 @@
+# Catálogo de fontes de vagas.
+# Campos descritos em fontes/SCHEMA.md.
+# Testes feitos em nov/2026 para um perfil "dev .NET sênior, 100% remoto, morando no Brasil".
+# Uma fonte que não serviu para esse perfil pode servir para outro: por isso fica aqui.
+
+versao_catalogo: 1
+
+fontes:
+
+  # ---------- Redes sociais ----------
+
+  - id: linkedin-jobs
+    nome: LinkedIn (aba Vagas)
+    url: https://www.linkedin.com/jobs/search-results/
+    tipo: rede-social
+    regioes: [brasil, latam, mundo, europa, eua, reino-unido, canada]
+    aceita_morador_brasil_remoto: sim
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt, pj, contractor-usd, contractor-eur]
+    areas: [geral, tecnologia]
+    idioma_vagas: [pt, en, es]
+    acesso:
+      metodo: navegador-logado
+      login: true
+      bloqueia_robo: false
+      alternativa: null
+    janela_busca: 24h
+    termos: >-
+      Automação vai contra os termos de uso do LinkedIn. Deixe como fonte
+      opcional, ligada só por quem aceitar o risco na própria conta.
+    teste:
+      data: 2026-11-25
+      resultado: funciona
+      observacao: Principal fonte. ~40 vagas por rodada com 4 termos de busca.
+    receita: fontes/receitas/linkedin-jobs.md
+    notas: O filtro de remoto (f_WT=2) às vezes é ignorado; filtrar pelo card.
+
+  - id: linkedin-posts
+    nome: LinkedIn (posts de recrutadores)
+    url: https://www.linkedin.com/search/results/content/
+    tipo: rede-social
+    regioes: [mundo]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt, pj, contractor-usd, contractor-eur, freela]
+    areas: [geral, tecnologia]
+    idioma_vagas: [pt, en, es]
+    acesso:
+      metodo: navegador-logado
+      login: true
+      bloqueia_robo: false
+      alternativa: null
+    janela_busca: 24h
+    termos: Mesmo aviso do LinkedIn Jobs.
+    teste:
+      data: 2026-11-25
+      resultado: funciona
+      observacao: >-
+        Muito ruído (vagas só EUA/W2/C2C, candidatos procurando emprego,
+        agregadores). Achou vagas que não estavam na aba Vagas.
+    receita: fontes/receitas/linkedin-posts.md
+    notas: null
+
+  # ---------- Consultorias de recrutamento (Brasil) ----------
+
+  - id: michael-page
+    nome: Michael Page / Page Personnel / Page Interim
+    url: https://www.michaelpage.com.br/jobs/tecnologia
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [hibrido, presencial, remoto]
+    regimes: [clt]
+    areas: [geral, tecnologia, executivo]
+    idioma_vagas: [pt, en]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: null
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: fora-do-escopo-testado
+      observacao: Nenhuma vaga .NET remota. Vagas de tecnologia são quase todas híbridas em SP.
+    receita: fontes/receitas/michael-page.md
+    notas: Boa para perfis híbridos/presenciais em capitais e cargos de gestão.
+
+  - id: robert-half
+    nome: Robert Half
+    url: https://www.roberthalf.com/br/pt/vagas
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [hibrido, presencial, remoto]
+    regimes: [clt, pj]
+    areas: [geral, tecnologia, executivo]
+    idioma_vagas: [pt, en]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: JSON-LD JobPosting na página de cada vaga
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: fora-do-escopo-testado
+      observacao: Só uma vaga de tecnologia, de mais de 30 dias.
+    receita: fontes/receitas/robert-half.md
+    notas: Links ficam em shadow DOM.
+
+  - id: hays
+    nome: Hays Brasil
+    url: https://www.hays.com.br/empregos-pesquisar
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [hibrido, presencial, remoto]
+    regimes: [clt, pj]
+    areas: [geral, tecnologia, executivo]
+    idioma_vagas: [pt, en]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: null
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: fora-do-escopo-testado
+      observacao: Nenhum resultado para ".NET" nem "desenvolvedor".
+    receita: fontes/receitas/hays.md
+    notas: null
+
+  - id: landtech
+    nome: LANDtech (Talenses Group)
+    url: https://landtech.net.br/jobs
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [hibrido, presencial, remoto]
+    regimes: [clt, pj]
+    areas: [tecnologia]
+    idioma_vagas: [pt]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: null
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: fora-do-escopo-testado
+      observacao: ~14 vagas de tecnologia, as de dev eram híbridas em SP.
+    receita: fontes/receitas/landtech.md
+    notas: Página da vaga mostra cidade, modalidade, regime e data.
+
+  - id: randstad
+    nome: Randstad Brasil
+    url: https://www.randstad.com.br/vagas/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [clt, pj]
+    areas: [geral, operacional, tecnologia]
+    idioma_vagas: [pt]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: JSON-LD JobPosting na página de cada vaga
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: fora-do-escopo-testado
+      observacao: A busca mistura vagas operacionais; a única .NET tinha mais de 30 dias.
+    receita: fontes/receitas/randstad.md
+    notas: Útil para perfis operacionais e presenciais no interior.
+
+  - id: rhf-talentos
+    nome: RHF Talentos
+    url: https://www.rhftalentos.com.br/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt, pj]
+    areas: [tecnologia]
+    idioma_vagas: [pt]
+    acesso:
+      metodo: manual
+      login: false
+      bloqueia_robo: false
+      alternativa: As vagas de tecnologia também são publicadas no LinkedIn.
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-25
+      resultado: nao-testado
+      observacao: Coberta indiretamente pelo LinkedIn.
+    receita: null
+    notas: null
+
+  - id: adecco
+    nome: Adecco
+    url: https://www.adecco.com.br/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [presencial, hibrido]
+    regimes: [clt, estagio]
+    areas: [geral, operacional]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Sem vitrine pública útil para tecnologia.}
+    receita: null
+    notas: null
+
+  - id: fesa
+    nome: FESA Group
+    url: https://www.fesagroup.com/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [presencial, hibrido]
+    regimes: [clt]
+    areas: [executivo]
+    idioma_vagas: [pt, en]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Foco em média e alta gestão.}
+    receita: null
+    notas: Útil para perfis de gestão.
+
+  - id: 99hunters
+    nome: 99Hunters
+    url: https://99hunters.com/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt, pj]
+    areas: [tecnologia]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Sem vitrine pública de vagas.}
+    receita: null
+    notas: null
+
+  - id: cia-de-estagios
+    nome: Cia de Estágios
+    url: https://www.ciadeestagios.com.br/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [estagio]
+    areas: [estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Só estágio e trainee.}
+    receita: null
+    notas: Ligar só para perfis de estágio/trainee.
+
+  - id: super-estagios
+    nome: Super Estágios
+    url: https://www.superestagios.com.br/
+    tipo: job-board
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [estagio]
+    areas: [estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Só estágio e trainee.}
+    receita: null
+    notas: Ligar só para perfis de estágio/trainee.
+
+  - id: bettha
+    nome: Bettha
+    url: https://www.bettha.com/
+    tipo: job-board
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [estagio, clt]
+    areas: [estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Foco em início de carreira.}
+    receita: null
+    notas: Ligar só para perfis de início de carreira.
+
+  - id: across
+    nome: Across
+    url: https://across.com.br/
+    tipo: consultoria
+    regioes: [brasil]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [presencial, hibrido, remoto]
+    regimes: [estagio]
+    areas: [estagio-trainee]
+    idioma_vagas: [pt]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-25, resultado: nao-testado, observacao: Programas de trainee.}
+    receita: null
+    notas: Ligar só para perfis de trainee.
+
+  # ---------- Sites de vagas remotas ----------
+
+  - id: remotar
+    nome: Remotar
+    url: https://remotar.com.br/
+    tipo: job-board
+    regioes: [brasil, mundo]
+    aceita_morador_brasil_remoto: sim
+    modalidades: [remoto]
+    regimes: [clt, pj, contractor-usd]
+    areas: [geral, tecnologia]
+    idioma_vagas: [pt, en]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: >-
+        O site usa api.remotar.com.br por baixo, mas a API não é documentada
+        para terceiros; use as páginas.
+    janela_busca: 48h
+    termos: null
+    teste:
+      data: 2026-11-26
+      resultado: funciona
+      observacao: 6 vagas .NET em 48h (2 Alta para o perfil testado). Melhor fonte nova.
+    receita: fontes/receitas/remotar.md
+    notas: Cards mostram nível, PJ/CLT, inglês e "vaga internacional".
+
+  - id: weworkremotely
+    nome: We Work Remotely
+    url: https://weworkremotely.com/
+    tipo: job-board
+    regioes: [mundo, eua, europa]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto]
+    regimes: [contractor-usd, clt, pj]
+    areas: [tecnologia, geral]
+    idioma_vagas: [en]
+    acesso:
+      metodo: rss
+      login: false
+      bloqueia_robo: false
+      alternativa: RSS por categoria (ver receita). A busca da página também funciona.
+    janela_busca: 30d
+    termos: Pode usar o RSS, desde que os links apontem de volta para o We Work Remotely.
+    teste:
+      data: 2026-11-26
+      resultado: funciona-pouco-volume
+      observacao: 1 vaga .NET em 21 dias ("Anywhere in the World").
+    receita: fontes/receitas/weworkremotely.md
+    notas: Forte em vagas em inglês de outras stacks.
+
+  - id: himalayas
+    nome: Himalayas
+    url: https://himalayas.app/
+    tipo: job-board
+    regioes: [mundo, eua, europa, latam]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto]
+    regimes: [contractor-usd, clt, pj]
+    areas: [tecnologia, geral]
+    idioma_vagas: [en]
+    acesso:
+      metodo: api
+      login: false
+      bloqueia_robo: true
+      alternativa: >-
+        API pública oficial (https://himalayas.app/jobs/api/search) com filtro
+        por país, nível, tipo de contrato e data. A página bloqueia robôs, a API não.
+    janela_busca: 48h
+    termos: >-
+      Mostrar crédito visível ao Himalayas com link; o botão de candidatura deve
+      usar o applicationLink da API; não repassar vagas para outros agregadores;
+      chamar a API do servidor, não do navegador. Termos completos em
+      https://himalayas.app/terms#api.
+    teste:
+      data: 2026-11-26
+      resultado: bloqueado
+      observacao: Página bloqueada por verificação anti-robô. API ainda não testada.
+    receita: fontes/receitas/himalayas.md
+    notas: Dados atualizados 1x por dia; não adianta consultar mais que isso.
+
+  - id: remoteok
+    nome: Remote OK
+    url: https://remoteok.com/
+    tipo: job-board
+    regioes: [mundo, eua, europa]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [remoto]
+    regimes: [contractor-usd, clt]
+    areas: [tecnologia, geral]
+    idioma_vagas: [en]
+    acesso:
+      metodo: pagina-publica
+      login: false
+      bloqueia_robo: false
+      alternativa: >-
+        Feed JSON público citado pelo próprio criador (endpoint /api com
+        parâmetro tags); confirmar URL e termos antes de usar.
+    janela_busca: 30d
+    termos: A confirmar.
+    teste:
+      data: 2026-11-26
+      resultado: fora-do-escopo-testado
+      observacao: Tags .NET e C# quase vazias; maioria das vagas restritas aos EUA.
+    receita: fontes/receitas/remoteok.md
+    notas: Mais útil para quem mora nos EUA ou Europa.
+
+  - id: jobgether
+    nome: Jobgether
+    url: https://jobgether.com/
+    tipo: agregador
+    regioes: [mundo, latam, europa, eua]
+    aceita_morador_brasil_remoto: sim
+    modalidades: [remoto]
+    regimes: [clt, pj, contractor-usd]
+    areas: [geral, tecnologia]
+    idioma_vagas: [en, pt, es]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: As vagas também são publicadas no LinkedIn.}
+    janela_busca: 48h
+    termos: null
+    teste:
+      data: 2026-11-26
+      resultado: nao-testado
+      observacao: Já aparece na busca do LinkedIn Jobs, que cobre esta fonte.
+    receita: null
+    notas: Ligar direto só para quem não usa a fonte LinkedIn.
+
+  - id: 4dayweek
+    nome: 4 Day Week
+    url: https://4dayweek.io/remote-jobs
+    tipo: job-board
+    regioes: [europa, reino-unido, eua]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [remoto, hibrido]
+    regimes: [clt, contractor-eur]
+    areas: [geral, tecnologia]
+    idioma_vagas: [en]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: Vagas novas ficam 48h só para assinantes Pro.
+    teste:
+      data: 2026-11-26
+      resultado: sem-filtro-util
+      observacao: Parâmetro de busca ignorado; nenhuma vaga .NET na listagem.
+    receita: null
+    notas: Interessante para quem prioriza semana de 4 dias.
+
+  - id: justremote
+    nome: JustRemote
+    url: https://justremote.co/
+    tipo: job-board
+    regioes: [mundo, europa, eua]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto]
+    regimes: [contractor-usd, clt]
+    areas: [geral, tecnologia]
+    idioma_vagas: [en]
+    acesso: {metodo: manual, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: Parte das vagas atrás de assinatura.
+    teste:
+      data: 2026-11-26
+      resultado: sem-filtro-util
+      observacao: Página de desenvolvedor carregou quase sem vagas visíveis.
+    receita: null
+    notas: null
+
+  - id: europeremotely
+    nome: EuropeRemotely
+    url: https://europeremotely.com/
+    tipo: job-board
+    regioes: [europa]
+    aceita_morador_brasil_remoto: nao
+    modalidades: [remoto]
+    regimes: [clt, contractor-eur]
+    areas: [tecnologia, geral]
+    idioma_vagas: [en]
+    acesso: {metodo: manual, login: false, bloqueia_robo: true, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste:
+      data: 2026-11-26
+      resultado: bloqueado
+      observacao: 403 no acesso automático.
+    receita: null
+    notas: Para quem mora na Europa ou tem cidadania europeia e aceita mudar.
+
+  - id: wellfound
+    nome: Wellfound (ex-AngelList Talent)
+    url: https://wellfound.com/jobs
+    tipo: job-board
+    regioes: [eua, mundo, europa]
+    aceita_morador_brasil_remoto: as-vezes
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt, contractor-usd]
+    areas: [startups, tecnologia]
+    idioma_vagas: [en]
+    acesso: {metodo: navegador-logado, login: true, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-26, resultado: nao-testado, observacao: Exige login.}
+    receita: null
+    notas: Mostra salário e equity antes de candidatar.
+
+  - id: otta
+    nome: Otta / Welcome to the Jungle
+    url: https://app.welcometothejungle.com/
+    tipo: job-board
+    regioes: [reino-unido, eua, europa]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt]
+    areas: [startups, tecnologia]
+    idioma_vagas: [en]
+    acesso: {metodo: navegador-logado, login: true, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-26, resultado: nao-testado, observacao: Voltado a residentes de Reino Unido, EUA e Europa.}
+    receita: null
+    notas: null
+
+  - id: cord
+    nome: Cord
+    url: https://cord.co/
+    tipo: job-board
+    regioes: [reino-unido, europa]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [remoto, hibrido, presencial]
+    regimes: [clt]
+    areas: [tecnologia]
+    idioma_vagas: [en]
+    acesso: {metodo: navegador-logado, login: true, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-26, resultado: nao-testado, observacao: Exige direito de trabalho no Reino Unido na maioria das vagas.}
+    receita: null
+    notas: Salário obrigatório e contato direto com o time.
+
+  - id: flexa
+    nome: Flexa Careers
+    url: https://flexa.careers/
+    tipo: job-board
+    regioes: [europa, reino-unido]
+    aceita_morador_brasil_remoto: raro
+    modalidades: [remoto, hibrido]
+    regimes: [clt, contractor-eur]
+    areas: [tecnologia, geral]
+    idioma_vagas: [en]
+    acesso: {metodo: pagina-publica, login: false, bloqueia_robo: false, alternativa: null}
+    janela_busca: 30d
+    termos: null
+    teste: {data: 2026-11-26, resultado: nao-testado, observacao: Voltado a Europa e Reino Unido.}
+    receita: null
+    notas: Empresas com flexibilidade auditada.
