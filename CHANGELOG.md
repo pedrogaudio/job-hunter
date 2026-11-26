@@ -2,6 +2,13 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões seguem [SemVer](https://semver.org/lang/pt-BR/).
 
+## [0.2.2] - 2026-11-26
+
+### Alterado
+- `COMO-USAR.md` reescrito com o passo a passo do app do Claude (desktop) e do Claude Code, incluindo instalação sem GitHub, repositório privado, atualização e limites.
+- README com seção de instalação rápida.
+- `marketplace.json` com descrição; validado com `claude plugin validate` e instalação local testada.
+
 ## [0.2.1] - 2026-11-26
 
 ### Alterado

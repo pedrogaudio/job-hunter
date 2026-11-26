@@ -6,6 +6,21 @@ A ideia: a pessoa envia o CV (em português ou inglês), o Claude faz uma entrev
 
 Nasceu de uma rotina diária real de busca de vagas .NET remotas, testada em novembro de 2026.
 
+## Instalação rápida
+
+**App do Claude (desktop):** Customize → Plugins → Add marketplace → `SEU-USUARIO/job-hunter` → instale **job-hunter**.
+
+**Claude Code:**
+
+```
+/plugin marketplace add SEU-USUARIO/job-hunter
+/plugin install job-hunter@job-hunter
+```
+
+Depois, numa conversa nova: "Quero procurar emprego, segue meu CV."
+
+Passo a passo completo dos dois jeitos, alternativa sem plugin (skills em .zip) e limites de cada um: [COMO-USAR.md](COMO-USAR.md).
+
 ## Status
 
 | Parte | Situação |
@@ -16,7 +31,6 @@ Nasceu de uma rotina diária real de busca de vagas .NET remotas, testada em nov
 | Skill `buscar-vagas` (busca, classificação, textos) | pronta para teste |
 | MCP com as buscas de sites públicos | a fazer (hoje a busca usa o navegador e leitura direta) |
 
-Para instalar e usar, veja [COMO-USAR.md](COMO-USAR.md).
 
 ## Como as fontes são escolhidas
 

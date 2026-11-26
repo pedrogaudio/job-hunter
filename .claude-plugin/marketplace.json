@@ -1,6 +1,9 @@
 {
   "name": "job-hunter",
-  "owner": { "name": "Pedro Gaudio" },
+  "description": "Busca de vagas guiada pelo CV, para qualquer área e país.",
+  "owner": {
+    "name": "Pedro Gaudio"
+  },
   "plugins": [
     {
       "name": "job-hunter",
