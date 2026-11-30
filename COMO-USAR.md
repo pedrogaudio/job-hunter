@@ -31,7 +31,7 @@ Para atualizar quando sair versão nova: em **Customize → Plugins**, clique em
 
 1. Ative a execução de código: **Settings → Capabilities → Code execution and file creation** (ou "Create and edit files").
 2. Vá em **Customize → Skills** → **+** → **Create skill** → **Upload a skill**.
-3. Envie `perfil.zip`, depois `revisar-cv.zip` e `buscar-vagas.zip` (um de cada vez). Cada zip contém a pasta da skill.
+3. Baixe `perfil.zip`, `revisar-cv.zip` e `buscar-vagas.zip` na página **Releases** do repositório (lado direito da página no GitHub) e envie um de cada vez. Cada zip contém a pasta da skill.
 
 ### Preparar
 
@@ -106,4 +106,4 @@ Depois peça, como no app: "Quero procurar emprego, meu CV está em meu-cv.pdf",
 
 ## Dar retorno
 
-Anote perguntas que faltaram, vagas mal classificadas e sites que falharam, e abra uma issue no repositório ou mande para quem te passou o plugin.
+Anote perguntas que faltaram, vagas mal classificadas e sites que falharam, e abra uma issue no repositório (há modelos prontos para cada caso) ou mande para quem te passou o plugin. Para propor uma mudança por pull request, veja [CONTRIBUTING.md](CONTRIBUTING.md). Não cole CV nem perfil em issues: elas são públicas.

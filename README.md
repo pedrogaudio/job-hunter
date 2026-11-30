@@ -68,6 +68,8 @@ skills/
 3. Respeite os termos de uso do site e registre-os em `termos`.
 4. Abra um pull request.
 
+Para feedback sem mexer em código, abra uma issue usando um dos modelos (feedback de uso, vaga mal classificada, site quebrado, site novo). Passo a passo de issues e PRs, inclusive pelo navegador: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Avisos
 
 - **LinkedIn**: automatizar o LinkedIn vai contra os termos de uso dele. A fonte fica disponível, mas desligada por padrão; cada pessoa decide se liga na própria conta.

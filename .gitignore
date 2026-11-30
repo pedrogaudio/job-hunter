@@ -10,3 +10,6 @@ vistas.json
 .DS_Store
 node_modules/
 __pycache__/
+
+# Zips gerados para a página Releases
+dist/

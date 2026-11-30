@@ -1,0 +1,34 @@
+name: Vaga mal classificada
+description: Uma vaga que veio como Alta e não deveria, ou o contrário
+labels: [classificacao]
+body:
+  - type: markdown
+    attributes:
+      value: "Não cole seu perfil. Descreva só o que importa (ex.: 'só aceito remoto', 'meta acima de X')."
+  - type: input
+    id: link
+    attributes:
+      label: Link da vaga
+    validations:
+      required: true
+  - type: dropdown
+    id: veio
+    attributes:
+      label: Como veio
+      options: [Alta, Menor, Renda extra, A confirmar, Ficou de fora]
+    validations:
+      required: true
+  - type: dropdown
+    id: deveria
+    attributes:
+      label: Como deveria vir
+      options: [Alta, Menor, Renda extra, A confirmar, Ficar de fora]
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por quê
+      description: O que na vaga ou no seu perfil deveria ter mudado a classificação.
+    validations:
+      required: true

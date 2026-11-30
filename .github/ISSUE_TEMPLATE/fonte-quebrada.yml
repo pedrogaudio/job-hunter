@@ -1,0 +1,21 @@
+name: Site de vagas quebrado
+description: Uma fonte do catálogo parou de funcionar ou mudou de layout
+labels: [fonte]
+body:
+  - type: input
+    id: fonte
+    attributes:
+      label: Fonte (id do catálogo ou nome do site)
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data em que falhou
+  - type: textarea
+    id: erro
+    attributes:
+      label: O que aconteceu
+      description: Mensagem do Claude, página de login, bloqueio, nenhuma vaga encontrada...
+    validations:
+      required: true

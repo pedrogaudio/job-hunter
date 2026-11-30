@@ -1,0 +1,33 @@
+name: Feedback de uso
+description: Algo confuso, uma pergunta que faltou, um texto de candidatura estranho
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues são públicas: não cole CV, perfil.yaml, salário, e-mail ou telefone."
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde você usou
+      options: [App do Claude (desktop), Claude Code, Skills em .zip, Outro]
+    validations:
+      required: true
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Qual parte
+      options: [Instalação, perfil (entrevista), revisar-cv, buscar-vagas, Busca agendada, Outra]
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+      description: O que você pediu, o que o Claude fez e o que você esperava.
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do plugin
+      description: Está em .claude-plugin/plugin.json ou na tela de plugins.

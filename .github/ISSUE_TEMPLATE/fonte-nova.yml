@@ -1,0 +1,22 @@
+name: Sugestão de site novo
+description: Um site de vagas ou consultoria que deveria estar no catálogo
+labels: [fonte, sugestao]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Site
+    validations:
+      required: true
+  - type: textarea
+    id: para-quem
+    attributes:
+      label: Para quem serve
+      description: Área, país, remoto ou presencial, estágio, etc.
+    validations:
+      required: true
+  - type: dropdown
+    id: login
+    attributes:
+      label: Precisa de login para ver as vagas?
+      options: [Não, Sim, Não sei]
